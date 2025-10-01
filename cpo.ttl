@@ -94,7 +94,7 @@ cceo:AcceptanceDecision rdf:type owl:Class ;
 cceo:AcceptanceDecisionSpecification rdf:type owl:Class ;
                                      rdfs:subClassOf cceo:DecisionSpecification ;
                                      rdfs:label "Acceptance Decision Specification"@en ;
-                                     skos:definition "A decision specificaiton that specifies that some proposition in a binary decision is to be carried out"@en ;
+                                     skos:definition "A decision specification that specifies that some proposition in a binary decision is to be carried out"@en ;
                                      cco2:ont00001754 "https://raw.githubusercontent.com/UMassCenterforeDesign/decision-making/master/decision_core.owl"@en ;
                                      cco2:ont00001760 "http://www.ontologyrepository.com/CommonCoreOntologies/Domain/CognitiveProcessOntology"^^xsd:anyURI .
 
@@ -119,7 +119,7 @@ cceo:ActOfCharacterization rdf:type owl:Class ;
 cceo:ActOfCritique rdf:type owl:Class ;
                    rdfs:subClassOf cceo:ActOfEvaluation ;
                    rdfs:label "Act of Critique"@en ;
-                   skos:definition "a detalied assessment of some portion of reality that was intentionally created."@en ;
+                   skos:definition "a detailed assessment of some portion of reality that was intentionally created."@en ;
                    cco2:ont00001760 "http://www.ontologyrepository.com/CommonCoreOntologies/Domain/CognitiveProcessOntology"^^xsd:anyURI .
 
 
@@ -135,7 +135,7 @@ cceo:ActOfEvaluation rdf:type owl:Class ;
 cceo:ActOfInformationCollection rdf:type owl:Class ;
                                 rdfs:subClassOf cco2:ont00000228 ;
                                 rdfs:label "Act of Information Collection"@en ;
-                                skos:definition "A process in response to an act of requesting information collection that is the acquiring of information that is not currently had by the agent's organization and the delivering of that informaiton to the requesting agent."@en ;
+                                skos:definition "A process in response to an act of requesting information collection that is the acquiring of information that is not currently had by the agent's organization and the delivering of that information to the requesting agent."@en ;
                                 cco2:ont00001760 "http://www.ontologyrepository.com/CommonCoreOntologies/Domain/CognitiveProcessOntology"^^xsd:anyURI .
 
 
@@ -143,7 +143,7 @@ cceo:ActOfInformationCollection rdf:type owl:Class ;
 cceo:ActOfInformationRetrieval rdf:type owl:Class ;
                                rdfs:subClassOf cco2:ont00000228 ;
                                rdfs:label "Act of Information Retrieval"@en ;
-                               skos:definition "A process in response to an act of requesting information retrieval that is the acquiring of information, had by the agent's organization, and devivering it to the requesting agent."@en ;
+                               skos:definition "A process in response to an act of requesting information retrieval that is the acquiring of information, had by the agent's organization, and delivering it to the requesting agent."@en ;
                                cco2:ont00001760 "http://www.ontologyrepository.com/CommonCoreOntologies/Domain/CognitiveProcessOntology"^^xsd:anyURI .
 
 
@@ -178,7 +178,7 @@ cceo:ActOfMonitoring rdf:type owl:Class ;
                      rdfs:comment "This was originally a subclass of CCO:Act of Observation, however seems better suited to be a subclass of an Act of Investigation."@en ,
                                   "This needs work to distinguish it from, for example, the act of answering the door." ;
                      rdfs:label "Act of Monitoring"@en ;
-                     skos:definition "An act of investigation wherby an agent waits for a change in, and observes, a circumstance with the intention of confirming or disconfirming the existence of some portion of reality."@en ;
+                     skos:definition "An act of investigation whereby an agent waits for a change in, and observes, a circumstance with the intention of confirming or disconfirming the existence of some portion of reality."@en ;
                      cco2:ont00001754 "Google Dictionary"@en ;
                      cco2:ont00001760 "http://www.ontologyrepository.com/CommonCoreOntologies/Domain/CognitiveProcessOntology"^^xsd:anyURI .
 
@@ -251,7 +251,7 @@ cceo:AffectiveRepresentation rdf:type owl:Class ;
 cceo:AnalogyComparing rdf:type owl:Class ;
                       rdfs:subClassOf cceo:IsomorphicComparing ;
                       rdfs:label "Analogy Comparing"@en ;
-                      skos:definition "An Isomorphic Comparing in which an AnalogyReprosentation and some other CognitiveRepresentation participate and are compared for the sake of reasoning and forming new representations that are believed."@en ;
+                      skos:definition "An Isomorphic Comparing in which an AnalogyRepresentation and some other CognitiveRepresentation participate and are compared for the sake of reasoning and forming new representations that are believed."@en ;
                       cco2:ont00001760 "http://www.ontologyrepository.com/CommonCoreOntologies/Domain/CognitiveProcessOntology"^^xsd:anyURI .
 
 
@@ -358,7 +358,7 @@ cceo:Capability rdf:type owl:Class ;
 ###  http://www.ontologyrepository.com/CommonCoreOntologies/Classification
 cceo:Classification rdf:type owl:Class ;
                     rdfs:subClassOf cco2:ont00000293 ;
-                    rdfs:comment "I can't find a defintion for this in DO #issue -dgl"@en ;
+                    rdfs:comment "I can't find a definition for this in DO #issue -dgl"@en ;
                     rdfs:label "Classification"@en ;
                     cco2:ont00001754 "https://raw.githubusercontent.com/UMassCenterforeDesign/decision-making/master/decision_core.owl"@en ;
                     cco2:ont00001760 "http://www.ontologyrepository.com/CommonCoreOntologies/Domain/CognitiveProcessOntology"^^xsd:anyURI .
@@ -594,7 +594,7 @@ cceo:EvaluationProtocol rdf:type owl:Class ;
 cceo:FormalComparing rdf:type owl:Class ;
                      rdfs:subClassOf cceo:IsomorphicComparing ;
                      rdfs:label "Formal Comparing"@en ;
-                     skos:definition "An Isomorphic Comparing that is the process of bringing CognitiveRepresentations about multiple formal systems into one to one correspondence."@en ;
+                     skos:definition "An Isomorphic Comparing that is the process of bringing CognitiveRepresentations about multiple formal systems into one-to-one correspondence."@en ;
                      cco2:ont00001760 "http://www.ontologyrepository.com/CommonCoreOntologies/Domain/CognitiveProcessOntology"^^xsd:anyURI .
 
 
@@ -611,7 +611,7 @@ cceo:Hypothesis rdf:type owl:Class ;
 cceo:IdentificationProcess rdf:type owl:Class ;
                            rdfs:subClassOf cceo:CognitiveProcess ;
                            rdfs:label "Identification Process"@en ;
-                           skos:definition "A Propspective Cognitive Process that has a Comparing Process and a Reasoning Process as subprocesses and realizes a Belief Disposition the realization of which is the formation of a Belief Representation about whether some Cognitive Representations are about the same entity."@en ;
+                           skos:definition "A Prospective Cognitive Process that has a Comparing Process and a Reasoning Process as subprocesses and realizes a Belief Disposition the realization of which is the formation of a Belief Representation about whether some Cognitive Representations are about the same entity."@en ;
                            cco2:ont00001760 "http://www.ontologyrepository.com/CommonCoreOntologies/Domain/CognitiveProcessOntology"^^xsd:anyURI .
 
 
@@ -619,7 +619,7 @@ cceo:IdentificationProcess rdf:type owl:Class ;
 cceo:ImaginationProcess rdf:type owl:Class ;
                         rdfs:subClassOf cceo:CognitiveProcess ;
                         rdfs:label "Imagination Process"@en ;
-                        skos:definition "A mental process that manipulates mental images and words that go beyond mere memory and thoughts about the objects and entities that the person has encountered, to visualise or consider entities and states of affairs that the person has never encountered and which may not yet exist or obtain in the world."@en ;
+                        skos:definition "A mental process that manipulates mental images and words that go beyond mere memory and thoughts about the objects and entities that the person has encountered, to visualize or consider entities and states of affairs that the person has never encountered, and which may not yet exist or obtain in the world."@en ;
                         cco2:ont00001760 "http://www.ontologyrepository.com/CommonCoreOntologies/Domain/CognitiveProcessOntology"^^xsd:anyURI .
 
 
@@ -743,7 +743,7 @@ cceo:MentalQuality rdf:type owl:Class ;
 ###  http://www.ontologyrepository.com/CommonCoreOntologies/MentalRepresentation
 cceo:MentalRepresentation rdf:type owl:Class ;
                           rdfs:subClassOf cceo:MentalQuality ;
-                          rdfs:comment "The is Ceusters and Smith's definition of cogntive representation. It better applies to mental representation which has cognitive representation as a subclass."@en ;
+                          rdfs:comment "The is Ceusters and Smith's definition of cognitive representation. It better applies to mental representation which has cognitive representation as a subclass."@en ;
                           rdfs:label "Mental Representation"@en ;
                           skos:definition "a representation which is a mental quality."@en ;
                           cco2:ont00001754 "http://ceur-ws.org/Vol-1515/regular10.pdf"@en ;
@@ -771,7 +771,7 @@ cceo:MethodSpecification rdf:type owl:Class ;
 cceo:ModelingProcess rdf:type owl:Class ;
                      rdfs:subClassOf cceo:ActOfAttending ;
                      rdfs:label "Modeling Process"@en ;
-                     skos:definition "a modelign process is an act of appraisal that yields a reproducible representation of the entity in the form of a model"@en ;
+                     skos:definition "a modeling process is an act of appraisal that yields a reproducible representation of the entity in the form of a model"@en ;
                      cco2:ont00001760 "http://www.ontologyrepository.com/CommonCoreOntologies/Domain/CognitiveProcessOntology"^^xsd:anyURI .
 
 
@@ -1066,7 +1066,7 @@ cceo:System rdf:type owl:Class ;
 cceo:UnrecognizedNon-ReferringRepresentationalUnit rdf:type owl:Class ;
                                                    rdfs:subClassOf cceo:Non-ReferringRepresentationalUnit ;
                                                    rdfs:label "UnrecognizedNon-ReferringRepresentationalUnit"@en ;
-                                                   skos:definition "A Non-Reffering Representational Unit which, although non-referring, is intended and believed to be about something."@en ;
+                                                   skos:definition "A Non-Referring Representational Unit which, although non-referring, is intended and believed to be about something."@en ;
                                                    cco2:ont00001754 "http://ceur-ws.org/Vol-1515/regular10.pdf"@en ;
                                                    cco2:ont00001760 "http://www.ontologyrepository.com/CommonCoreOntologies/Domain/CognitiveProcessOntology"^^xsd:anyURI .
 
